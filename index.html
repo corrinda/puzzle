@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Puzzle Sale · March 15, 2027 · Denver Highlands</title>
+<meta name="description" content="Over 300 jigsaw puzzles for sale on March 15, 2027 in Denver's Highlands neighborhood. Sign up to get the sale time.">
+<style>
+  :root { --ink:#1f2a44; --accent:#e4572e; --soft:#fff6ec; --card:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--soft); line-height:1.6; }
+  header { background:var(--ink); color:#fff; text-align:center; padding:64px 20px 56px; }
+  header .tag { letter-spacing:.2em; text-transform:uppercase; font-size:.85rem; opacity:.8; font-family: Arial, sans-serif; }
+  header h1 { font-size:clamp(2.2rem, 6vw, 3.6rem); margin:.3em 0 .2em; line-height:1.1; }
+  header .when { font-size:1.3rem; }
+  header .when strong { color:#ffb38a; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 60px; }
+  section { background:var(--card); border-radius:14px; padding:28px; margin-bottom:24px; box-shadow:0 2px 10px rgba(31,42,68,.08); }
+  h2 { margin-top:0; }
+  .brands { display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; margin:0; }
+  .brands li { background:var(--soft); border:2px solid var(--ink); border-radius:999px; padding:6px 16px; font-family: Arial, sans-serif; font-weight:bold; }
+  .facts { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px,1fr)); gap:16px; text-align:center; }
+  .facts div { background:var(--soft); border-radius:10px; padding:16px; }
+  .facts .big { font-size:1.6rem; font-weight:bold; color:var(--accent); display:block; }
+  form { display:grid; gap:12px; }
+  label { font-family: Arial, sans-serif; font-weight:bold; font-size:.95rem; }
+  input { width:100%; padding:12px; font-size:1rem; border:2px solid #c9cfdb; border-radius:8px; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:14px; font-size:1.1rem; font-weight:bold; cursor:pointer; }
+  button:hover { filter:brightness(1.08); }
+  .note { font-size:.9rem; opacity:.75; font-family: Arial, sans-serif; }
+  footer { text-align:center; padding:20px; font-family: Arial, sans-serif; font-size:.85rem; opacity:.7; }
+</style>
+</head>
+<body>
+<header>
+  <div class="tag">One day only · Denver, Colorado</div>
+  <h1>The Big Puzzle Sale</h1>
+  <div class="when"><strong>March 15, 2027</strong> · Highlands neighborhood</div>
+</header>
+<main>
+  <section>
+    <div class="facts">
+      <div><span class="big">300+</span>puzzles</div>
+      <div><span class="big">Mar 15</span>2027</div>
+      <div><span class="big">Highlands</span>Denver, CO</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Brands you'll find</h2>
+    <p>More than 300 puzzles, many from favorite makers, including:</p>
+    <ul class="brands">
+      <li>Liberty</li>
+      <li>eeBoo</li>
+      <li>Galison</li>
+      <li>Laurence King</li>
+      <li>Werkshoppe</li>
+    </ul>
+  </section>
+
+  <section id="signup">
+    <h2>Get the sale time</h2>
+    <p>The exact time and address will be announced closer to the day. Leave your email and we'll let you know.</p>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" autocomplete="name">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <input type="hidden" name="_subject" value="New sign-up: Big Puzzle Sale">
+      <button type="submit">Notify me</button>
+      <p class="note">We'll only use your email to tell you about this sale.</p>
+    </form>
+  </section>
+</main>
+<footer>The Big Puzzle Sale · Highlands, Denver, Colorado · March 15, 2027</footer>
+</body>
+</html>
